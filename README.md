@@ -1,4 +1,4 @@
-[![Build Status](https://ci.codemc.org/buildStatus/icon?job=BentoBoxWorld/AutoIslandPurge)](https://ci.codemc.org/job/BentoBoxWorld/job/AutoIslandPurge/)
+[![Build Status](https://ci.codemc.io/buildStatus/icon?job=BentoBoxWorld/AutoIslandPurge)](https://ci.codemc.io/job/BentoBoxWorld/job/AutoIslandPurge/)
 
 # AutoIslandPurge
 
